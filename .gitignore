@@ -1,0 +1,34 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+build/
+dist/
+
+# Editors / OS
+.vscode/
+.idea/
+.claude/
+.DS_Store
+
+# Data (download or regenerate, see README)
+data/raw/
+data/raw_clips.zip
+data/processed/
+data/demos*/
+data/calib/*.jpg
+
+# Generated outputs
+outputs/
+docs/results/
+docs/pipeline/
+docs/media/
+*.mp4
+*.MOV
+*.mov
+*.zip
+
+JOB_POSTING.md
+docs/figures/

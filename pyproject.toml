@@ -1,0 +1,38 @@
+[project]
+name = "pushwm"
+version = "0.1.0"
+description = "A world model learned from phone clips drives a simulated Franka Panda to push a cap around obstacles"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "arthurlevis" }]
+requires-python = ">=3.11"
+keywords = ["world model", "robotics", "mujoco", "planning", "manipulation"]
+dependencies = [
+    "mujoco>=3.2",
+    "numpy>=1.26",
+    "opencv-python>=4.9",
+    "mediapipe>=0.10",
+    "torch>=2.3",
+    "imageio[ffmpeg]>=2.34",
+    "matplotlib>=3.8",
+    "tqdm>=4.66",
+    "pyyaml>=6.0",
+]
+
+[project.urls]
+Repository = "https://github.com/arthurlevis/capWM"
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/pushwm"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-rs"  # list skipped tests with their reason
