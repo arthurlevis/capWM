@@ -1,6 +1,8 @@
 # capWM
 
-A small world model learned from phone videos of a finger pushing a bottle cap, used by a sampling planner to drive a simulated Franka Panda that pushes the cap to a goal around obstacles (MuJoCo). It supports world models being more sample-efficient than VLAs: on the same 9 minutes of clips, the world-model planner succeeds in about two-thirds of episodes, while a fine-tuned SmolVLA succeeds in none.
+A small world model learned from phone videos of a finger pushing a bottle cap, used by a sampling planner to drive a simulated Franka Panda that pushes the cap to a goal around obstacles (MuJoCo).
+
+It supports world models being more sample-efficient than VLAs: on the same 9 minutes of clips, the world-model planner succeeds in about two-thirds of episodes, while a fine-tuned SmolVLA succeeds in none.
 
 <img src="docs/animations/opposite_world_panda.gif" width="300"/>
 
